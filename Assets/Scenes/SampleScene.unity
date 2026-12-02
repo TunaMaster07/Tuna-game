@@ -396,6 +396,7 @@ GameObject:
   - component: {fileID: 737817547}
   - component: {fileID: 737817546}
   - component: {fileID: 737817548}
+  - component: {fileID: 737817549}
   m_Layer: 0
   m_Name: GameObject
   m_TagString: Untagged
@@ -480,6 +481,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript1
   expPerKill: 35000
   killCount: 3
+--- !u!114 &737817549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 737817543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2041c7c2d2ccf94081a82792e56f969, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Battle
+  heroHp: 100
+  heroAttack: 30
+  heroDefense: 10
+  monsterHp: 80
+  monsterAttack: 25
+  monsterDefense: 5
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
