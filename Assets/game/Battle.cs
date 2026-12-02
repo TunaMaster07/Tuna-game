@@ -33,7 +33,6 @@ public class Battle : MonoBehaviour
             }
             Attack(turn, monster, hero);
         }
-        d
         string winner = monster.IsDead() ? hero.name : monster.name;
         Debug.Log(winner + " 승리 (" + turn + " 턴)");
     }
